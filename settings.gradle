@@ -1,13 +1,18 @@
-# KOINZY LOCK
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
 
-Aplikasi pengunci aplikasi Android.
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
 
-## Target
-- Realme C21
-- Android 10
-
-## Fitur
-- PIN administrator
-- Pilihan aplikasi yang dikunci
-- Layar verifikasi PIN
-- Pengaturan keamanan
+rootProject.name = 'KOINZY LOCK'
+include ':app'
